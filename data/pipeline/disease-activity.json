@@ -7,31 +7,31 @@
     "tierC_source": "Manual \u2014 operator updated on NYSDOH outbreak declaration"
   },
   "covid-19": {
-    "level": "moderate",
+    "level": "low",
     "trend": "stable",
-    "note": "Statewide wastewater signal at 6th percentile (population-weighted). 0 of 2 monitored counties reporting above median.",
-    "dataSourceLabel": "CDC NWSS wastewater surveillance, updated 2026-11-29",
-    "wastewaterPercentile": 6.3,
-    "wastewaterCounties": 2,
-    "lastUpdated": "2026-11-29"
+    "note": "Statewide wastewater signal at 11th percentile (population-weighted). 0 of 7 monitored counties reporting above median.",
+    "dataSourceLabel": "CDC NWSS wastewater surveillance, updated 2026-11-30",
+    "wastewaterPercentile": 10.8,
+    "wastewaterCounties": 7,
+    "lastUpdated": "2026-11-30"
   },
   "influenza": {
-    "level": "watch",
+    "level": "high",
     "trend": "stable",
-    "note": "Statewide wastewater signal at 4th percentile (population-weighted). 0 of 2 monitored counties reporting above median.",
-    "dataSourceLabel": "CDC NWSS wastewater surveillance, updated 2026-11-29",
-    "wastewaterPercentile": 4.2,
-    "wastewaterCounties": 2,
-    "lastUpdated": "2026-11-29"
+    "note": "Statewide wastewater signal at 10th percentile (population-weighted). 0 of 7 monitored counties reporting above median.",
+    "dataSourceLabel": "CDC NWSS wastewater surveillance, updated 2026-11-30",
+    "wastewaterPercentile": 10.0,
+    "wastewaterCounties": 7,
+    "lastUpdated": "2026-11-30"
   },
   "rsv": {
     "level": "low",
     "trend": "stable",
-    "note": "Statewide wastewater signal at 1th percentile (population-weighted). 0 of 2 monitored counties reporting above median.",
-    "dataSourceLabel": "CDC NWSS wastewater surveillance, updated 2026-11-29",
-    "wastewaterPercentile": 1.0,
-    "wastewaterCounties": 2,
-    "lastUpdated": "2026-11-29"
+    "note": "Statewide wastewater signal at 2th percentile (population-weighted). 0 of 7 monitored counties reporting above median.",
+    "dataSourceLabel": "CDC NWSS wastewater surveillance, updated 2026-11-30",
+    "wastewaterPercentile": 1.6,
+    "wastewaterCounties": 7,
+    "lastUpdated": "2026-11-30"
   },
   "norovirus": {
     "level": "low",
