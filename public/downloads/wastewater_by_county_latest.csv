@@ -1,31 +1,31 @@
 county_fips,county_name,pathogen_slug,pathogen_raw,sample_date,percentile,detect_prop_15d,trend_pct_15d,our_level,our_trend,plant_name,population_served,fetched_at
-36005,Bronx,covid-19,SARS-CoV-2,2026-11-21,8.5,,,moderate,stable,ID:1388,1173448,2026-12-09T22:08:02Z
-36005,Bronx,influenza,Influenza A virus,2026-11-21,4.83,,,low,stable,ID:1388,1173448,2026-12-09T22:08:02Z
-36005,Bronx,rsv,RSV,2026-11-21,1.0,,,low,stable,ID:1388,1173448,2026-12-09T22:08:02Z
-36047,Kings,covid-19,SARS-CoV-2,2026-11-21,8.97,,,moderate,stable,ID:1308,318262,2026-12-09T22:08:02Z
-36047,Kings,covid-19,SARS-CoV-2,2026-11-21,3.89,,,low,stable,ID:1309,647635,2026-12-09T22:08:02Z
-36047,Kings,covid-19,SARS-CoV-2,2026-11-21,12.06,,,high,stable,ID:1311,923524,2026-12-09T22:08:02Z
-36047,Kings,covid-19,SARS-CoV-2,2026-11-21,4.97,,,watch,stable,ID:1312,257556,2026-12-09T22:08:02Z
-36047,Kings,influenza,Influenza A virus,2026-11-21,6.78,,,watch,stable,ID:1308,318262,2026-12-09T22:08:02Z
-36047,Kings,influenza,Influenza A virus,2026-11-21,4.87,,,low,stable,ID:1309,647635,2026-12-09T22:08:02Z
-36047,Kings,influenza,Influenza A virus,2026-11-21,7.9,,,watch,stable,ID:1311,923524,2026-12-09T22:08:02Z
-36047,Kings,influenza,Influenza A virus,2026-11-21,3.3,,,low,stable,ID:1312,257556,2026-12-09T22:08:02Z
-36047,Kings,rsv,RSV,2026-11-21,1.0,,,low,stable,ID:1308,318262,2026-12-09T22:08:02Z
-36047,Kings,rsv,RSV,2026-11-21,1.0,,,low,stable,ID:1309,647635,2026-12-09T22:08:02Z
-36047,Kings,rsv,RSV,2026-11-21,1.0,,,low,stable,ID:1311,923524,2026-12-09T22:08:02Z
-36047,Kings,rsv,RSV,2026-11-21,1.0,,,low,stable,ID:1312,257556,2026-12-09T22:08:02Z
-36061,New York,covid-19,SARS-CoV-2,2026-11-21,4.91,,,watch,stable,ID:1337,649549,2026-12-09T22:08:02Z
-36061,New York,influenza,Influenza A virus,2026-11-21,9.94,,,watch,stable,ID:1337,649549,2026-12-09T22:08:02Z
-36061,New York,rsv,RSV,2026-11-21,1.0,,,low,stable,ID:1337,649549,2026-12-09T22:08:02Z
-36075,Oswego,covid-19,SARS-CoV-2,2026-11-28,13.01,,,high,stable,ID:1378,30000,2026-12-09T22:08:02Z
-36075,Oswego,influenza,Influenza A virus,2026-11-28,4.11,,,low,stable,ID:1378,30000,2026-12-09T22:08:02Z
-36075,Oswego,rsv,RSV,2026-11-28,1.0,,,low,stable,ID:1378,30000,2026-12-09T22:08:02Z
-36081,Queens,covid-19,SARS-CoV-2,2026-11-21,5.24,,,watch,stable,ID:1384,894311,2026-12-09T22:08:02Z
-36081,Queens,covid-19,SARS-CoV-2,2026-11-21,9.44,,,moderate,stable,ID:1387,457817,2026-12-09T22:08:02Z
-36081,Queens,influenza,Influenza A virus,2026-11-21,2.96,,,low,stable,ID:1384,894311,2026-12-09T22:08:02Z
-36081,Queens,influenza,Influenza A virus,2026-11-21,10.31,,,moderate,stable,ID:1387,457817,2026-12-09T22:08:02Z
-36081,Queens,rsv,RSV,2026-11-21,1.0,,,low,stable,ID:1384,894311,2026-12-09T22:08:02Z
-36081,Queens,rsv,RSV,2026-11-21,1.0,,,low,stable,ID:1387,457817,2026-12-09T22:08:02Z
-36109,Tompkins,covid-19,SARS-CoV-2,2026-11-21,3.15,,,low,stable,ID:1431,90000,2026-12-09T22:08:02Z
-36109,Tompkins,influenza,Influenza A virus,2026-11-21,2.46,,,low,stable,ID:1431,90000,2026-12-09T22:08:02Z
-36109,Tompkins,rsv,RSV,2026-11-21,1.0,,,low,stable,ID:1431,90000,2026-12-09T22:08:02Z
+36005,Bronx,covid-19,SARS-CoV-2,2026-11-21,8.5,,,moderate,stable,ID:1388,1173448,2026-12-10T23:46:37Z
+36005,Bronx,influenza,Influenza A virus,2026-11-21,4.83,,,low,stable,ID:1388,1173448,2026-12-10T23:46:37Z
+36005,Bronx,rsv,RSV,2026-11-21,1.0,,,low,stable,ID:1388,1173448,2026-12-10T23:46:37Z
+36047,Kings,covid-19,SARS-CoV-2,2026-11-21,8.97,,,moderate,stable,ID:1308,318262,2026-12-10T23:46:37Z
+36047,Kings,covid-19,SARS-CoV-2,2026-11-21,3.89,,,low,stable,ID:1309,647635,2026-12-10T23:46:37Z
+36047,Kings,covid-19,SARS-CoV-2,2026-11-21,12.06,,,high,stable,ID:1311,923524,2026-12-10T23:46:37Z
+36047,Kings,covid-19,SARS-CoV-2,2026-11-21,4.97,,,watch,stable,ID:1312,257556,2026-12-10T23:46:37Z
+36047,Kings,influenza,Influenza A virus,2026-11-21,6.78,,,watch,stable,ID:1308,318262,2026-12-10T23:46:37Z
+36047,Kings,influenza,Influenza A virus,2026-11-21,4.87,,,low,stable,ID:1309,647635,2026-12-10T23:46:37Z
+36047,Kings,influenza,Influenza A virus,2026-11-21,7.9,,,watch,stable,ID:1311,923524,2026-12-10T23:46:37Z
+36047,Kings,influenza,Influenza A virus,2026-11-21,3.3,,,low,stable,ID:1312,257556,2026-12-10T23:46:37Z
+36047,Kings,rsv,RSV,2026-11-21,1.0,,,low,stable,ID:1308,318262,2026-12-10T23:46:37Z
+36047,Kings,rsv,RSV,2026-11-21,1.0,,,low,stable,ID:1309,647635,2026-12-10T23:46:37Z
+36047,Kings,rsv,RSV,2026-11-21,1.0,,,low,stable,ID:1311,923524,2026-12-10T23:46:37Z
+36047,Kings,rsv,RSV,2026-11-21,1.0,,,low,stable,ID:1312,257556,2026-12-10T23:46:37Z
+36061,New York,covid-19,SARS-CoV-2,2026-11-21,4.91,,,watch,stable,ID:1337,649549,2026-12-10T23:46:37Z
+36061,New York,influenza,Influenza A virus,2026-11-21,9.94,,,watch,stable,ID:1337,649549,2026-12-10T23:46:37Z
+36061,New York,rsv,RSV,2026-11-21,1.0,,,low,stable,ID:1337,649549,2026-12-10T23:46:37Z
+36075,Oswego,covid-19,SARS-CoV-2,2026-11-28,13.01,,,high,stable,ID:1378,30000,2026-12-10T23:46:37Z
+36075,Oswego,influenza,Influenza A virus,2026-11-28,4.11,,,low,stable,ID:1378,30000,2026-12-10T23:46:37Z
+36075,Oswego,rsv,RSV,2026-11-28,1.0,,,low,stable,ID:1378,30000,2026-12-10T23:46:37Z
+36081,Queens,covid-19,SARS-CoV-2,2026-11-21,5.24,,,watch,stable,ID:1384,894311,2026-12-10T23:46:37Z
+36081,Queens,covid-19,SARS-CoV-2,2026-11-21,9.44,,,moderate,stable,ID:1387,457817,2026-12-10T23:46:37Z
+36081,Queens,influenza,Influenza A virus,2026-11-21,2.96,,,low,stable,ID:1384,894311,2026-12-10T23:46:37Z
+36081,Queens,influenza,Influenza A virus,2026-11-21,10.31,,,moderate,stable,ID:1387,457817,2026-12-10T23:46:37Z
+36081,Queens,rsv,RSV,2026-11-21,1.0,,,low,stable,ID:1384,894311,2026-12-10T23:46:37Z
+36081,Queens,rsv,RSV,2026-11-21,1.0,,,low,stable,ID:1387,457817,2026-12-10T23:46:37Z
+36109,Tompkins,covid-19,SARS-CoV-2,2026-11-21,3.15,,,low,stable,ID:1431,90000,2026-12-10T23:46:37Z
+36109,Tompkins,influenza,Influenza A virus,2026-11-21,2.46,,,low,stable,ID:1431,90000,2026-12-10T23:46:37Z
+36109,Tompkins,rsv,RSV,2026-11-21,1.0,,,low,stable,ID:1431,90000,2026-12-10T23:46:37Z
