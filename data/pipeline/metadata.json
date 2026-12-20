@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-19T12:58:22Z",
-  "sitewideNote": "Data updated December 19, 2026",
+  "lastUpdated": "2026-12-20T13:04:06Z",
+  "sitewideNote": "Data updated December 20, 2026",
   "sources": {
     "wastewater": {
-      "lastFetched": "2026-12-19T12:58:21Z",
-      "recordsAdded": 655,
+      "lastFetched": "2026-12-20T13:04:06Z",
+      "recordsAdded": 467,
       "updateFrequency": "daily"
     },
     "respiratory-pdf": {
@@ -32,7 +32,7 @@
       ]
     },
     "compute_levels": {
-      "lastRun": "2026-12-19T12:58:22Z",
+      "lastRun": "2026-12-20T13:04:06Z",
       "month": 12
     }
   },
