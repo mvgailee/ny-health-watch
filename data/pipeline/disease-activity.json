@@ -10,28 +10,28 @@
     "level": "low",
     "trend": "stable",
     "note": "Statewide wastewater signal at 25th percentile (population-weighted). 5 of 52 monitored counties reporting above median.",
-    "dataSourceLabel": "CDC NWSS wastewater surveillance, updated 2026-12-24",
+    "dataSourceLabel": "CDC NWSS wastewater surveillance, updated 2026-12-25",
     "wastewaterPercentile": 24.9,
     "wastewaterCounties": 52,
-    "lastUpdated": "2026-12-24"
+    "lastUpdated": "2026-12-25"
   },
   "influenza": {
     "level": "low",
     "trend": "stable",
     "note": "Statewide wastewater signal at 16th percentile (population-weighted). 4 of 45 monitored counties reporting above median.",
-    "dataSourceLabel": "CDC NWSS wastewater surveillance, updated 2026-12-24",
+    "dataSourceLabel": "CDC NWSS wastewater surveillance, updated 2026-12-25",
     "wastewaterPercentile": 16.4,
     "wastewaterCounties": 45,
-    "lastUpdated": "2026-12-24"
+    "lastUpdated": "2026-12-25"
   },
   "rsv": {
     "level": "low",
     "trend": "stable",
     "note": "Statewide wastewater signal at 3th percentile (population-weighted). 0 of 43 monitored counties reporting above median.",
-    "dataSourceLabel": "CDC NWSS wastewater surveillance, updated 2026-12-24",
+    "dataSourceLabel": "CDC NWSS wastewater surveillance, updated 2026-12-25",
     "wastewaterPercentile": 3.0,
     "wastewaterCounties": 43,
-    "lastUpdated": "2026-12-24"
+    "lastUpdated": "2026-12-25"
   },
   "norovirus": {
     "level": "low",
