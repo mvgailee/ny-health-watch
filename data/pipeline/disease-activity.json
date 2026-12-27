@@ -9,29 +9,29 @@
   "covid-19": {
     "level": "low",
     "trend": "stable",
-    "note": "Statewide wastewater signal at 25th percentile (population-weighted). 5 of 52 monitored counties reporting above median.",
-    "dataSourceLabel": "CDC NWSS wastewater surveillance, updated 2026-12-26",
-    "wastewaterPercentile": 24.9,
-    "wastewaterCounties": 52,
-    "lastUpdated": "2026-12-26"
+    "note": "Statewide wastewater signal at 29th percentile (population-weighted). 5 of 48 monitored counties reporting above median.",
+    "dataSourceLabel": "CDC NWSS wastewater surveillance, updated 2026-12-27",
+    "wastewaterPercentile": 28.6,
+    "wastewaterCounties": 48,
+    "lastUpdated": "2026-12-27"
   },
   "influenza": {
-    "level": "low",
+    "level": "high",
     "trend": "stable",
-    "note": "Statewide wastewater signal at 16th percentile (population-weighted). 4 of 45 monitored counties reporting above median.",
-    "dataSourceLabel": "CDC NWSS wastewater surveillance, updated 2026-12-26",
-    "wastewaterPercentile": 16.4,
-    "wastewaterCounties": 45,
-    "lastUpdated": "2026-12-26"
+    "note": "Statewide wastewater signal at 10th percentile (population-weighted). 4 of 42 monitored counties reporting above median.",
+    "dataSourceLabel": "CDC NWSS wastewater surveillance, updated 2026-12-27",
+    "wastewaterPercentile": 10.0,
+    "wastewaterCounties": 42,
+    "lastUpdated": "2026-12-27"
   },
   "rsv": {
     "level": "low",
     "trend": "stable",
-    "note": "Statewide wastewater signal at 3th percentile (population-weighted). 0 of 43 monitored counties reporting above median.",
-    "dataSourceLabel": "CDC NWSS wastewater surveillance, updated 2026-12-26",
-    "wastewaterPercentile": 3.0,
-    "wastewaterCounties": 43,
-    "lastUpdated": "2026-12-26"
+    "note": "Statewide wastewater signal at 2th percentile (population-weighted). 0 of 40 monitored counties reporting above median.",
+    "dataSourceLabel": "CDC NWSS wastewater surveillance, updated 2026-12-27",
+    "wastewaterPercentile": 1.5,
+    "wastewaterCounties": 40,
+    "lastUpdated": "2026-12-27"
   },
   "norovirus": {
     "level": "low",
