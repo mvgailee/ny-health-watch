@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-31T15:05:40Z",
-  "sitewideNote": "Data updated December 31, 2026",
+  "lastUpdated": "2027-01-01T15:38:10Z",
+  "sitewideNote": "Data updated January 01, 2027",
   "sources": {
     "wastewater": {
-      "lastFetched": "2026-12-31T15:05:40Z",
+      "lastFetched": "2027-01-01T15:38:10Z",
       "recordsAdded": 457,
       "updateFrequency": "daily"
     },
@@ -32,8 +32,8 @@
       ]
     },
     "compute_levels": {
-      "lastRun": "2026-12-31T15:05:40Z",
-      "month": 12
+      "lastRun": "2027-01-01T15:38:10Z",
+      "month": 1
     }
   },
   "pipelineVersion": "1.0.0"
